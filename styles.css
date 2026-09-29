@@ -33,27 +33,27 @@
   --text-muted: #9ba5bb;
   --text-faint: #6d7791;
 
-  /* Accents */
-  --accent: #6ea8fe;
-  --accent-soft: rgba(110, 168, 254, 0.14);
-  --accent-2: #a78bfa;
-  --accent-3: #34d399;
-  --on-accent: #06080d;
-  --ring: rgba(110, 168, 254, 0.6);
-  --glow-1: rgba(110, 168, 254, 0.5);
-  --glow-2: rgba(167, 139, 250, 0.42);
+  /* Accents — sky, bubblegum and mint: brighter and friendlier than before. */
+  --accent: #7cc4ff;
+  --accent-soft: rgba(124, 196, 255, 0.15);
+  --accent-2: #ff8fd0;
+  --accent-3: #4ee1a0;
+  --on-accent: #08101c;
+  --ring: rgba(124, 196, 255, 0.65);
+  --glow-1: rgba(124, 196, 255, 0.5);
+  --glow-2: rgba(255, 143, 208, 0.42);
   --grid-line: rgba(255, 255, 255, 0.045);
 
   /* Gradients */
   --grad-accent: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
   --grad-text: linear-gradient(120deg, #ffffff 10%, #b9c6e4 55%, #8f9fc4 100%);
 
-  /* Radii */
-  --radius-xs: 6px;
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 22px;
-  --radius-xl: 30px;
+  /* Radii — generous, because soft corners read as friendly. */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 34px;
   --radius-pill: 999px;
 
   /* Spacing */
@@ -80,9 +80,9 @@
   --shadow-lg: 0 40px 90px -40px rgba(0, 0, 0, 0.9);
   --shadow-glow: 0 24px 70px -34px var(--glow-1);
 
-  /* Typography */
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  /* Typography — rounded system faces first, where the platform has them. */
+  --font-sans: ui-rounded, "Segoe UI Variable Display", system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
     "Liberation Mono", monospace;
 
@@ -106,6 +106,10 @@
   --dur: 260ms;
   --dur-slow: 560ms;
 
+  /* Cartoon avatar (see .avatar in section 9). The face colours live in
+     assets/me.png; only the plate behind it follows the theme. */
+  --avatar-plate: #1a2130;
+
   --z-backdrop: 0;
   --z-content: 1;
   --z-nav: 50;
@@ -125,14 +129,14 @@
   --text-muted: #4d5872;
   --text-faint: #6c7791;
 
-  --accent: #2f6fe4;
-  --accent-soft: rgba(47, 111, 228, 0.1);
-  --accent-2: #7c4dff;
+  --accent: #2b6ef2;
+  --accent-soft: rgba(43, 110, 242, 0.1);
+  --accent-2: #d6338c;
   --accent-3: #0f9d63;
   --on-accent: #ffffff;
-  --ring: rgba(47, 111, 228, 0.5);
-  --glow-1: rgba(47, 111, 228, 0.32);
-  --glow-2: rgba(124, 77, 255, 0.26);
+  --ring: rgba(43, 110, 242, 0.5);
+  --glow-1: rgba(43, 110, 242, 0.32);
+  --glow-2: rgba(214, 51, 140, 0.24);
   --grid-line: rgba(15, 23, 42, 0.05);
 
   --grad-text: linear-gradient(120deg, #0d1423 5%, #35415c 60%, #4a5877 100%);
@@ -142,6 +146,9 @@
   --shadow-md: 0 18px 44px -24px rgba(15, 23, 42, 0.3);
   --shadow-lg: 0 40px 90px -46px rgba(15, 23, 42, 0.35);
   --shadow-glow: 0 24px 70px -38px var(--glow-1);
+
+  /* The plate lightens so the black outlines still read against it. */
+  --avatar-plate: #dde7fb;
 }
 
 /* 2. Reset & base -------------------------------------------------------- */
@@ -424,8 +431,14 @@ ol {
   letter-spacing: 0.02em;
   color: var(--on-accent);
   background: var(--grad-accent);
-  border-radius: 0.7rem;
+  border-radius: 0.9rem;
   box-shadow: var(--shadow-glow);
+  transition: transform var(--dur) var(--ease-spring);
+}
+
+.brand:hover .brand__mark,
+.brand:focus-visible .brand__mark {
+  transform: rotate(-8deg) scale(1.06);
 }
 
 .brand__text {
@@ -621,7 +634,7 @@ ol {
 }
 
 .btn--primary:hover {
-  transform: translateY(-2px);
+  transform: translateY(-2px) rotate(-1deg);
   box-shadow: 0 28px 60px -28px var(--glow-1);
 }
 
@@ -636,7 +649,7 @@ ol {
 }
 
 .btn--ghost:hover {
-  transform: translateY(-2px);
+  transform: translateY(-2px) rotate(1deg);
   background: var(--surface-strong);
   border-color: var(--border-strong);
 }
@@ -657,13 +670,15 @@ ol {
   border-radius: var(--radius-pill);
   transition: color var(--dur-fast) var(--ease-out),
     border-color var(--dur-fast) var(--ease-out),
-    background-color var(--dur-fast) var(--ease-out);
+    background-color var(--dur-fast) var(--ease-out),
+    transform var(--dur) var(--ease-spring);
 }
 
 .chip:hover {
   color: var(--text);
   background: var(--accent-soft);
   border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  transform: translateY(-2px) rotate(-1.5deg);
 }
 
 .pill {
@@ -824,6 +839,19 @@ ol {
   font-variant-numeric: tabular-nums;
 }
 
+/* One colour per number, so the row reads as a set of stickers. */
+.stats__item:nth-child(1) dd {
+  color: var(--accent);
+}
+
+.stats__item:nth-child(2) dd {
+  color: var(--accent-2);
+}
+
+.stats__item:nth-child(3) dd {
+  color: var(--accent-3);
+}
+
 /* 8. Sections / cards ---------------------------------------------------- */
 .card {
   position: relative;
@@ -901,6 +929,65 @@ ol {
   flex-direction: column;
   gap: var(--space-4);
   color: var(--text-muted);
+}
+
+/* The "short version" opener reads louder than the paragraphs around it. */
+.about__lead {
+  padding: 0.1rem 0 0.1rem var(--space-4);
+  font-size: var(--fs-lg);
+  color: var(--text);
+  border-left: 3px solid var(--accent);
+  border-radius: 3px;
+}
+
+/* Cartoon avatar — gradient ring, theme-tinted plate, small code sticker. */
+.avatar {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  text-align: center;
+}
+
+.avatar__frame {
+  position: relative;
+  display: block;
+  width: min(12.5rem, 72%);
+  padding: 4px;
+  background: var(--grad-accent);
+  border-radius: 50%;
+  box-shadow: var(--shadow-glow);
+}
+
+.avatar__art {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--avatar-plate);
+  border-radius: 50%;
+}
+
+.avatar__badge {
+  position: absolute;
+  right: 0.3rem;
+  bottom: 0.3rem;
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  color: var(--on-accent);
+  background: var(--grad-accent);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+}
+
+.avatar__badge .icon {
+  stroke-width: 2.2;
+}
+
+.avatar__caption {
+  font-size: var(--fs-sm);
+  color: var(--text-faint);
 }
 
 .ticks {
@@ -1004,6 +1091,12 @@ ol {
   box-shadow: 0 0 0 4px var(--accent-soft);
 }
 
+/* Alternate the bead colours down the timeline. */
+.timeline__item:nth-child(even) .timeline__node {
+  border-color: var(--accent-2);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent-2) 20%, transparent);
+}
+
 .timeline__card {
   display: flex;
   flex-direction: column;
@@ -1069,6 +1162,24 @@ ol {
   background: var(--accent-soft);
   border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
   border-radius: var(--radius-md);
+}
+
+/* Cycle the glyph colour across the grid so it never looks like a template. */
+.project:nth-child(3n + 2) .project__glyph {
+  color: var(--accent-2);
+  background: color-mix(in srgb, var(--accent-2) 13%, transparent);
+  border-color: color-mix(in srgb, var(--accent-2) 28%, transparent);
+}
+
+.project:nth-child(3n + 3) .project__glyph {
+  color: var(--accent-3);
+  background: color-mix(in srgb, var(--accent-3) 13%, transparent);
+  border-color: color-mix(in srgb, var(--accent-3) 30%, transparent);
+}
+
+/* A hair of tilt on the status pills — enough to feel hand-placed. */
+.project .pill {
+  transform: rotate(-1.5deg);
 }
 
 .project .card__title {

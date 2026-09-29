@@ -183,10 +183,10 @@ if (contactEmail) {
 /* ------------------------------------------------------- tagline rotator */
 const rotator = qs('#rotator');
 const phrases = [
-    'modern solutions for legacy systems',
-    'scalable .NET and Angular applications',
-    'automation that removes manual work',
-    'microservices other teams can reuse',
+    'modern replacements for creaky old systems',
+    'APIs other teams actually enjoy using',
+    'automation that quietly deletes busywork',
+    'software that still makes sense in ten years',
 ];
 if (rotator && phrases.length > 1) {
     let index = 0;
