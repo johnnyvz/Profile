@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Cover art for PDF Merge: Merge PDF folders with page &amp; size limits">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101728"/>
+      <stop offset=".55" stop-color="#0b0f1b"/>
+      <stop offset="1" stop-color="#06080f"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx=".16" cy=".1" r=".9">
+      <stop offset="0" stop-color="#ffc66d" stop-opacity=".46"/>
+      <stop offset=".55" stop-color="#ffc66d" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#ffc66d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx=".94" cy=".98" r=".85">
+      <stop offset="0" stop-color="#ff8fd0" stop-opacity=".36"/>
+      <stop offset=".6" stop-color="#ff8fd0" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#ff8fd0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".02"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <rect width="800" height="450" fill="url(#glowA)"/>
+  <rect width="800" height="450" fill="url(#glowB)"/>
+  <path d="M0 372 C 180 340 300 420 520 384 C 640 364 740 380 800 356 V450 H0Z" fill="#ffffff" fill-opacity=".028"/>
+  <rect x="52" y="112" width="224" height="224" rx="52" fill="url(#tile)" stroke="#ffffff" stroke-opacity=".16"/>
+  <circle cx="164" cy="224" r="86" fill="#ffc66d" fill-opacity=".09"/>
+  <g transform="translate(164 224)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-10 -26 -2)">
+      <rect x="-80" y="-52" width="58" height="86" rx="10" fill="#0b0f1b" stroke="#ffc66d" stroke-width="5" stroke-opacity=".65"/>
+    </g>
+    <g transform="rotate(10 34 -2)">
+      <rect x="14" y="-52" width="58" height="86" rx="10" fill="#0b0f1b" stroke="#ffc66d" stroke-width="5" stroke-opacity=".65"/>
+    </g>
+    <rect x="-38" y="-64" width="76" height="104" rx="12" fill="#0d1424" stroke="#ffc66d" stroke-width="5"/>
+    <path d="M10 -64 V-40 H38" stroke="#ffc66d" stroke-width="5"/>
+    <text x="0" y="8" text-anchor="middle" font-size="25" font-weight="800" letter-spacing="1" fill="#ff8fd0" stroke="none" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace">PDF</text>
+    <path d="M-24 28 H24" stroke="#ffc66d" stroke-width="5" stroke-opacity=".6"/>
+  </g>
+  <g font-family="ui-rounded, 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, sans-serif">
+    <text x="322" y="148" font-size="15" font-weight="700" letter-spacing="2.4" fill="#ffc66d">JOHNNYVZ / PDF_MERGE</text>
+    <text x="322" y="206" font-size="44" font-weight="750" letter-spacing="-.6" fill="#f4f7fc">PDF Merge</text>
+    <text x="322" y="248" font-size="18" font-weight="500" fill="#9ba5bb">Merge PDF folders with</text>
+    <text x="322" y="274" font-size="18" font-weight="500" fill="#9ba5bb">page &amp; size limits</text>
+    <g transform="translate(322 304)">
+      <rect x="0" y="0" width="252" height="34" rx="17" fill="#ffc66d" fill-opacity=".14" stroke="#ffc66d" stroke-opacity=".42"/>
+      <circle cx="19" cy="17" r="5" fill="#ffc66d"/>
+      <text x="32" y="22.5" font-size="14" font-weight="650" fill="#dfe7f5">Python · Utility · Private</text>
+    </g>
+  </g>
+  <g transform="translate(744 48)">
+    <circle cx="0" cy="0" r="4" fill="#ffc66d"/>
+    <circle cx="-14" cy="0" r="4" fill="#ffc66d" fill-opacity=".55"/>
+    <circle cx="-28" cy="0" r="4" fill="#ffc66d" fill-opacity=".28"/>
+  </g>
+</svg>

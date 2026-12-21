@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Cover art for Data: The product catalogue data workbench">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101728"/>
+      <stop offset=".55" stop-color="#0b0f1b"/>
+      <stop offset="1" stop-color="#06080f"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx=".16" cy=".1" r=".9">
+      <stop offset="0" stop-color="#ffc66d" stop-opacity=".46"/>
+      <stop offset=".55" stop-color="#ffc66d" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#ffc66d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx=".94" cy=".98" r=".85">
+      <stop offset="0" stop-color="#4ee1a0" stop-opacity=".36"/>
+      <stop offset=".6" stop-color="#4ee1a0" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#4ee1a0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".02"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <rect width="800" height="450" fill="url(#glowA)"/>
+  <rect width="800" height="450" fill="url(#glowB)"/>
+  <path d="M0 372 C 180 340 300 420 520 384 C 640 364 740 380 800 356 V450 H0Z" fill="#ffffff" fill-opacity=".028"/>
+  <rect x="52" y="112" width="224" height="224" rx="52" fill="url(#tile)" stroke="#ffffff" stroke-opacity=".16"/>
+  <circle cx="164" cy="224" r="86" fill="#ffc66d" fill-opacity=".09"/>
+  <g transform="translate(164 224)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-9 -62 4)">
+      <rect x="-88" y="-34" width="40" height="76" rx="9" fill="#0b0f1b" stroke="#ffc66d" stroke-width="4" stroke-opacity=".55"/>
+      <path d="M-80 -12 H-68 M-80 2 H-68" stroke="#ffc66d" stroke-width="4" stroke-opacity=".55"/>
+    </g>
+    <g transform="rotate(9 62 4)">
+      <rect x="48" y="-34" width="40" height="76" rx="9" fill="#0b0f1b" stroke="#ffc66d" stroke-width="4" stroke-opacity=".55"/>
+      <path d="M58 -12 H70 M58 2 H70" stroke="#ffc66d" stroke-width="4" stroke-opacity=".55"/>
+    </g>
+    <rect x="-22" y="-80" width="44" height="20" rx="7" fill="#4ee1a0"/>
+    <rect x="-34" y="-64" width="68" height="138" rx="20" fill="#0d1424" stroke="#ffc66d" stroke-width="5"/>
+    <rect x="-20" y="-30" width="40" height="52" rx="9" stroke="#4ee1a0" stroke-width="4"/>
+    <path d="M-8 -18 H8 M-8 -6 H8 M-8 6 H2" stroke="#4ee1a0" stroke-width="4"/>
+  </g>
+  <g font-family="ui-rounded, 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, sans-serif">
+    <text x="322" y="148" font-size="15" font-weight="700" letter-spacing="2.4" fill="#ffc66d">JOHNNYVZ / DATA</text>
+    <text x="322" y="206" font-size="50" font-weight="750" letter-spacing="-.6" fill="#f4f7fc">Data</text>
+    <text x="322" y="248" font-size="18" font-weight="500" fill="#9ba5bb">The product catalogue</text>
+    <text x="322" y="274" font-size="18" font-weight="500" fill="#9ba5bb">data workbench</text>
+    <g transform="translate(322 304)">
+      <rect x="0" y="0" width="221" height="34" rx="17" fill="#ffc66d" fill-opacity=".14" stroke="#ffc66d" stroke-opacity=".42"/>
+      <circle cx="19" cy="17" r="5" fill="#ffc66d"/>
+      <text x="32" y="22.5" font-size="14" font-weight="650" fill="#dfe7f5">C# · Desktop · Private</text>
+    </g>
+  </g>
+  <g transform="translate(744 48)">
+    <circle cx="0" cy="0" r="4" fill="#ffc66d"/>
+    <circle cx="-14" cy="0" r="4" fill="#ffc66d" fill-opacity=".55"/>
+    <circle cx="-28" cy="0" r="4" fill="#ffc66d" fill-opacity=".28"/>
+  </g>
+</svg>

@@ -39,6 +39,7 @@ jobs:
           mkdir -p _site
           cp index.html styles.css _site/
           cp -r js _site/
+          cp -r assets _site/
 
       - name: Configure Pages
         # Pages must be switched on once by hand before this workflow can publish:

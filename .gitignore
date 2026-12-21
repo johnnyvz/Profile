@@ -5,6 +5,11 @@ node_modules/
 *.tsbuildinfo
 _site/
 
+# Python tooling (tools/prepare-avatar.py)
+__pycache__/
+*.pyc
+.venv/
+
 # Logs
 *.log
 npm-debug.log*
