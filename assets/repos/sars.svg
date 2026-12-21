@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Cover art for SARS: Tax-return document compressor &amp; PDF merger">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101728"/>
+      <stop offset=".55" stop-color="#0b0f1b"/>
+      <stop offset="1" stop-color="#06080f"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx=".16" cy=".1" r=".9">
+      <stop offset="0" stop-color="#ff8fd0" stop-opacity=".46"/>
+      <stop offset=".55" stop-color="#ff8fd0" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#ff8fd0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx=".94" cy=".98" r=".85">
+      <stop offset="0" stop-color="#ffc66d" stop-opacity=".36"/>
+      <stop offset=".6" stop-color="#ffc66d" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#ffc66d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".02"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <rect width="800" height="450" fill="url(#glowA)"/>
+  <rect width="800" height="450" fill="url(#glowB)"/>
+  <path d="M0 372 C 180 340 300 420 520 384 C 640 364 740 380 800 356 V450 H0Z" fill="#ffffff" fill-opacity=".028"/>
+  <rect x="52" y="112" width="224" height="224" rx="52" fill="url(#tile)" stroke="#ffffff" stroke-opacity=".16"/>
+  <circle cx="164" cy="224" r="86" fill="#ff8fd0" fill-opacity=".09"/>
+  <g transform="translate(164 224)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-46 -70 H18 L56 -32 V56 A12 12 0 0 1 44 68 H-46 A12 12 0 0 1 -58 56 V-58 A12 12 0 0 1 -46 -70 Z" stroke="#ff8fd0" stroke-width="5"/>
+    <path d="M18 -70 V-32 H56" stroke="#ff8fd0" stroke-width="5"/>
+    <rect x="-42" y="-44" width="48" height="36" rx="7" stroke="#ffc66d" stroke-width="4"/>
+    <path d="M-40 -18 L-25 -32 L-15 -22 L-4 -31 L4 -18" stroke="#ffc66d" stroke-width="4"/>
+    <circle cx="-8" cy="-35" r="3" fill="#ffc66d"/>
+    <path d="M-36 16 H26 M-36 32 H0" stroke="#ff8fd0" stroke-width="5" stroke-opacity=".7"/>
+    <path d="M36 10 V44 M26 34 L36 44 L46 34" stroke="#ffc66d" stroke-width="5"/>
+  </g>
+  <g font-family="ui-rounded, 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, sans-serif">
+    <text x="322" y="148" font-size="15" font-weight="700" letter-spacing="2.4" fill="#ff8fd0">JOHNNYVZ / SARS</text>
+    <text x="322" y="206" font-size="50" font-weight="750" letter-spacing="-.6" fill="#f4f7fc">SARS</text>
+    <text x="322" y="248" font-size="18" font-weight="500" fill="#9ba5bb">Tax-return document</text>
+    <text x="322" y="274" font-size="18" font-weight="500" fill="#9ba5bb">compressor &amp; PDF merger</text>
+    <g transform="translate(322 304)">
+      <rect x="0" y="0" width="221" height="34" rx="17" fill="#ff8fd0" fill-opacity=".14" stroke="#ff8fd0" stroke-opacity=".42"/>
+      <circle cx="19" cy="17" r="5" fill="#ff8fd0"/>
+      <text x="32" y="22.5" font-size="14" font-weight="650" fill="#dfe7f5">C# · Utility · Private</text>
+    </g>
+  </g>
+  <g transform="translate(744 48)">
+    <circle cx="0" cy="0" r="4" fill="#ff8fd0"/>
+    <circle cx="-14" cy="0" r="4" fill="#ff8fd0" fill-opacity=".55"/>
+    <circle cx="-28" cy="0" r="4" fill="#ff8fd0" fill-opacity=".28"/>
+  </g>
+</svg>
